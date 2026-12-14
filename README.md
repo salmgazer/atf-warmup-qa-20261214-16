@@ -1,2 +1,5 @@
-# atf-warmup-qa-20261214-16
-Synthetic ATF Build staging AI evaluation fixture for December 14, 2026
+# Patchlist
+
+Synthetic ATF Build staging fixture. No participant or partner data.
+
+Open the GitHub Pages site to try this browser-based warmup submission.
